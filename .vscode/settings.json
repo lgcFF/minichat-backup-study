@@ -1,0 +1,24 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.autocomplete": "default",
+    "files.associations": {
+        "*.props": "xml",
+        "*.ui": "xml",
+        "*.proto": "proto3",
+        "iosfwd": "cpp"
+    },
+    "files.exclude": {
+        "**/*.pb.cc": false,
+        "**/x64": true,
+        "**/Debug": true,
+        "**/Release": true
+    },
+    "search.exclude": {
+        "**/message.pb.cc": true,
+        "**/message.pb.h": true,
+        "**/message.grpc.pb.cc": true,
+        "**/message.grpc.pb.h": true,
+        "**/*.dll": true
+    }
+}

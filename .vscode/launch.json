@@ -1,0 +1,50 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "run GateServer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server/GateServer/x64/Debug/GateServer.exe",
+            "cwd": "${workspaceFolder}/server/GateServer/x64/Debug",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build GateServer (Debug x64)"
+        },
+        {
+            "name": "run StatusServer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server/StatusServer/x64/Debug/StatusServer.exe",
+            "cwd": "${workspaceFolder}/server/StatusServer/x64/Debug",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build StatusServer (Debug x64)"
+        },
+        {
+            "name": "run ChatServer1",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server/ChatServer/x64/Debug/ChatServer.exe",
+            "cwd": "${workspaceFolder}/server/ChatServer/x64/Debug",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build ChatServer1 (Debug x64)"
+        },
+        {
+            "name": "run ChatServer2",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server/ChatServer2/x64/Debug/ChatServer.exe",
+            "cwd": "${workspaceFolder}/server/ChatServer2/x64/Debug",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build ChatServer2 (Debug x64)"
+        },
+        {
+            "name": "run ResourceServer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server/ResourceServer/x64/Debug/ResourceServer.exe",
+            "cwd": "${workspaceFolder}/server/ResourceServer/x64/Debug",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build ResourceServer (Debug x64)"
+        }
+    ]
+}

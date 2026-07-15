@@ -1,3 +1,8 @@
+# VS Code generated IntelliSense database (do not commit)
+.vscode/BROWSE.VC.DB
+.vscode/BROWSE.VC.DB-shm
+.vscode/BROWSE.VC.DB-wal
+.vscode/ipch/
 build-llfcchat*
 Debug
 x64

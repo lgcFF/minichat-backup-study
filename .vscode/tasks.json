@@ -1,0 +1,66 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}"
+    },
+    "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+    },
+    "problemMatcher": "$msCompile",
+    "tasks": [
+        {
+            "label": "build GateServer (Debug x64)",
+            "type": "process",
+            "command": "${workspaceFolder}\\.vscode\\build.bat",
+            "args": ["server\\GateServer\\GateServer.sln"],
+            "group": "build"
+        },
+        {
+            "label": "build StatusServer (Debug x64)",
+            "type": "process",
+            "command": "${workspaceFolder}\\.vscode\\build.bat",
+            "args": ["server\\StatusServer\\StatusServer.sln"],
+            "group": "build"
+        },
+        {
+            "label": "build ChatServer1 (Debug x64)",
+            "type": "process",
+            "command": "${workspaceFolder}\\.vscode\\build.bat",
+            "args": ["server\\ChatServer\\ChatServer.sln"],
+            "group": "build"
+        },
+        {
+            "label": "build ChatServer2 (Debug x64)",
+            "type": "process",
+            "command": "${workspaceFolder}\\.vscode\\build.bat",
+            "args": ["server\\ChatServer2\\ChatServer.sln"],
+            "group": "build"
+        },
+        {
+            "label": "build ResourceServer (Debug x64)",
+            "type": "process",
+            "command": "${workspaceFolder}\\.vscode\\build.bat",
+            "args": ["server\\ResourceServer\\ResourceServer.sln"],
+            "group": "build"
+        },
+        {
+            "label": "build ALL servers (Debug x64)",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "build GateServer (Debug x64)",
+                "build StatusServer (Debug x64)",
+                "build ChatServer1 (Debug x64)",
+                "build ChatServer2 (Debug x64)",
+                "build ResourceServer (Debug x64)"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
